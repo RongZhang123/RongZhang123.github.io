@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rong Zhang — Research</title>
-  <meta name="description" content="Research by Rong Zhang, Ph.D. Candidate in Agricultural Economics at Texas A&M University." />
+  <meta name="description" content="Rong Zhang’s research in agricultural marketing and empirical industrial organization covers retail pricing, product assortment, consumer demand, and online recommendations." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;family=Roboto+Slab:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
 
     /* al-folio-inspired styling: neutral background and typography */
@@ -105,8 +105,8 @@
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
-    .subhead:first-of-type { margin-top: 12px; }
-    /* Neutral-gray entries make papers easier to scan without overpowering content. */
+    #research > section { scroll-margin-top: 24px; }
+    #research > section:first-of-type .subhead { margin-top: 12px; }
     .paper {
       background: var(--wash);
       border: 1px solid var(--border);
@@ -114,17 +114,60 @@
       margin: 17px 0 19px;
       padding: 18px 22px;
     }
-    .paper-title { font-size: 18px; font-weight: 600; line-height: 1.46; margin: 0 0 7px; }
-    .paper-meta { font-size: 14px; color: var(--muted); line-height: 1.7; margin: 5px 0; }
+    .paper-title { font-size: 18px; font-weight: 600; line-height: 1.46; margin: 0; text-wrap: pretty; }
+    .paper-meta { font-size: 14px; color: var(--muted); line-height: 1.7; margin: 5px 0 0; }
+    .paper-link { display: inline-block; margin-left: 8px; font-weight: 500; }
     .paper-desc {
-    font-size: 15px;
-    line-height: 1.7;
-    margin: 8px 0;
-    text-align: justify;
-    text-justify: inter-word;
-}
-    .paper-link { font-size: 14px; font-weight: 500; margin: 9px 0; }
-    @media (max-width: 700px) { #research { padding: 0; } #research > h2 { font-size: 27px; } .subhead { font-size: 20px; } .paper { padding: 15px 17px; } }
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 10px 0 0;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+    details { margin-top: 7px; }
+    summary {
+      display: flex;
+      width: fit-content;
+      align-items: center;
+      gap: 9px;
+      min-height: 32px;
+      padding: 2px 8px 2px 2px;
+      color: var(--brand);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+    }
+    details[open] > summary::before { transform: translateY(-2px) rotate(45deg); }
+    summary:hover { color: var(--brand-dark); text-decoration: underline; text-underline-offset: 3px; }
+    summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 2px; }
+    summary + .paper-desc { margin-top: 4px; }
+    @media (max-width: 700px) {
+      #research > h2 { font-size: 27px; }
+      .subhead { font-size: 20px; }
+      .paper { padding: 15px 17px; }
+      .paper-link { display: block; width: fit-content; margin: 6px 0 0; }
+      summary { min-height: 40px; }
+    }
+    @media (max-width: 480px) {
+      .paper-desc { text-align: start; hyphens: manual; }
+    }
+    @media print {
+      details:not([open])::details-content { content-visibility: visible; }
+      summary { display: none; }
+      .paper { break-inside: avoid; }
+      .subhead { break-after: avoid; }
+    }
   </style>
 </head>
 <body>
@@ -149,50 +192,84 @@
 
       <section id="job-market-paper" aria-labelledby="jmp-heading">
         <h3 class="subhead" id="jmp-heading">Job Market Paper</h3>
-        <article class="paper">
-          <h4 class="paper-title">Retail Scale, Product Assortment, and Price Competition: Evidence from the U.S. Yogurt Market</h4>
+        <article class="paper" aria-labelledby="retail-title">
+          <h4 class="paper-title" id="retail-title">Retail Scale, Product Assortment, and Price Competition: Evidence from the U.S. Yogurt Market</h4>
           <p class="paper-meta">With Mengjie Li and Yvette Zhang</p>
-          <p class="paper-desc">Large retailers differ from smaller retailers not only in costs and bargaining power but also in the products they carry. The expansion of large retail chains can reshape both the prices consumers pay and the variety of products available to them. This paper studies how retailer scale affects price competition through product assortment. We develop a model in which larger retailers carry broader assortments, which changes their pricing incentives across products. As a result, large retailers can charge lower prices for products also sold by competitors even without lower marginal costs. Using NielsenIQ Retail Scanner Data for the U.S. yogurt market, we find that large chains carry broader and more expensive product assortments while charging lower prices for identical UPCs. We find little evidence that these price differences are driven by lower marginal costs. The results show that product assortment is an important channel through which retailer scale affects prices and that average-price comparisons can mask differences in prices for comparable products.</p>
+          <details open>
+            <summary aria-label="Abstract for Retail Scale, Product Assortment, and Price Competition">Abstract</summary>
+            <p class="paper-desc">Using 2022 NielsenIQ scanner data, we find that large U.S. grocery chains charge 7.7% more for yogurt on average than small chains, yet about 6% less for the same product in the same week. Large chains stock a larger share of high-priced products and carry an average of 21 yogurt brands per store, compared with five at small chains.</p>
+            <p class="paper-desc">We also follow stores that changed parent companies between 2006 and 2022. Relative to nearby stores, those joining larger chains gained brands, while those joining smaller chains lost them. Differences in assortment trends before the switch limit causal interpretation.</p>
+            <p class="paper-desc">Why might a wider assortment encourage lower prices? In our model, raising the price of one item can send a shopper to another store. The more products the shopper would have bought, the more the retailer stands to lose. Preliminary estimates from our demand and pricing models suggest similar retail margins across chain sizes and provide little evidence of a systematic marginal cost advantage for large chains.</p>
+          </details>
         </article>
       </section>
 
-      <section aria-labelledby="publications-heading">
+      <section id="publications" aria-labelledby="publications-heading">
         <h3 class="subhead" id="publications-heading">Publications</h3>
-        <article class="paper">
-          <h4 class="paper-title">The Pink Tax: Price Discrimination, Product Differentiation, and Gender-Based Pricing in Consumer Packaged Goods</h4>
-          <p class="paper-meta">Rong Zhang and Yvette Y. Zhang (2026). <em>Southern Economic Journal</em>.</p>
-          <p class="paper-link"><a href="https://doi.org/10.1002/soej.70068" target="_blank" rel="noopener noreferrer">Published article</a></p>
+        <article class="paper" id="pink-tax" aria-labelledby="pink-tax-title">
+          <h4 class="paper-title" id="pink-tax-title">The Pink Tax: Price Discrimination, Product Differentiation, and Gender-Based Pricing in Consumer Packaged Goods</h4>
+          <p class="paper-meta">Rong Zhang and Yu Yvette Zhang (2026). <em>Southern Economic Journal</em>.
+            <a class="paper-link" href="https://doi.org/10.1002/soej.70068" target="_blank" rel="noopener noreferrer">Published article</a>
+          </p>
+          <details>
+            <summary aria-label="Abstract for The Pink Tax">Abstract</summary>
+            <p class="paper-desc">Do higher prices for products marketed to women reflect higher costs or higher markups? Using NielsenIQ scanner data, we find that toothbrushes marketed to women cost 2.6% more on average than those marketed to men. After New York banned gender-based pricing in 2020, the price gap narrowed relative to comparison states but persisted.</p>
+            <p class="paper-desc">Our demand estimates suggest that shoppers view toothbrushes marketed to men as weak substitutes for those marketed to women. In our model, this limited substitution allows firms to sustain higher markups on toothbrushes marketed to women despite lower estimated marginal costs.</p>
+          </details>
         </article>
       </section>
 
-      <section aria-labelledby="working-papers-heading">
+      <section id="working-papers" aria-labelledby="working-papers-heading">
         <h3 class="subhead" id="working-papers-heading">Working Papers</h3>
-        <article class="paper">
-          <h4 class="paper-title">Assortative Marriage, Female Labor Supply, and Household Income Inequality in China</h4>
-          <p class="paper-meta">With Song Zhou and Yvette Zhang</p>
+        <article class="paper" id="personalization" aria-labelledby="personalization-title">
+          <h4 class="paper-title" id="personalization-title">Who Gains from Personalization at Fixed Product Visibility? Evidence from ZOZOTOWN</h4>
+          <details>
+            <summary aria-label="Abstract for Who Gains from Personalization at Fixed Product Visibility?">Abstract</summary>
+            <p class="paper-desc">Can a retailer attract more clicks by changing who sees each product while keeping its display frequency and position fixed? This paper uses randomized recommendations from ZOZOTOWN, a Japanese fashion retailer, to evaluate alternative ways of matching products to shoppers.</p>
+            <p class="paper-desc">In the largest catalog, matching individual products to two audiences yields an estimated 14.6% more clicks than showing both audiences the same product mix. Estimated gains are smaller or negative in the other two catalogs. In the largest catalog, a simpler rule that groups products by display frequency produces nearly as many clicks. Compared with this simpler rule, individual matching shifts clicks from one highly visible product to items just outside the top 20% by display frequency.</p>
+          </details>
         </article>
-        <article class="paper">
-          <h4 class="paper-title">When Lipstick Effect Meets Engel’s Law: How Do Households Reallocate Spending across Economic Cycles?</h4>
+
+        <article class="paper" id="lipstick-effect" aria-labelledby="lipstick-title">
+          <h4 class="paper-title" id="lipstick-title">When Lipstick Effect Meets Engel’s Law: How Do Households Reallocate Spending across Economic Cycles?</h4>
           <p class="paper-meta">With Lingxiao Wang, Wenying Li, and Yvette Zhang</p>
+          <details>
+            <summary aria-label="Abstract for When Lipstick Effect Meets Engel’s Law">Abstract</summary>
+            <p class="paper-desc">When budgets tighten, can households devote a larger share of spending to both food staples and small luxuries? We study purchases by more than 164,000 U.S. households in the NielsenIQ Consumer Panel from 2006 to 2020. We estimate an EASI demand system for seven categories, tracking prices for identical products to distinguish price changes from shifts to cheaper brands.</p>
+            <p class="paper-desc">For both the Great Recession and 2020, our model predicts that as total spending falls, households devote larger shares of their budgets to staples and nail care. The share spent on lipstick rises only during the Great Recession. We find more consistent evidence of the lipstick effect for nail care than for lipstick itself.</p>
+          </details>
+        </article>
+
+        <article class="paper" id="assortative-marriage" aria-labelledby="marriage-title">
+          <h4 class="paper-title" id="marriage-title">Assortative Marriage, Female Labor Supply, and Household Income Inequality in China</h4>
+          <p class="paper-meta">With Song Zhou and Yvette Zhang</p>
+          <details>
+            <summary aria-label="Abstract for Assortative Marriage, Female Labor Supply, and Household Income Inequality in China">Abstract</summary>
+            <p class="paper-desc">How much does marriage between people with similar levels of education contribute to household income inequality? Using Chinese General Social Survey data from 2010 to 2018, we document an increase in educational sorting among spouses. We compare observed couples with randomly paired spouses while holding each person’s earnings fixed.</p>
+            <p class="paper-desc">Household labor income is more unequal among actual couples, with the largest differences above the median. Separate simulations show that changes in married women’s employment and working hours play a smaller role in household income inequality.</p>
+          </details>
         </article>
       </section>
 
-      <section aria-labelledby="wip-heading">
+      <section id="work-in-progress" aria-labelledby="wip-heading">
         <h3 class="subhead" id="wip-heading">Work in Progress</h3>
-        <article class="paper">
-          <h4 class="paper-title">Marrying Alike, Needing Less? Assortative Marriage and Wealth Adequacy</h4>
+        <article class="paper" aria-labelledby="wealth-title">
+          <h4 class="paper-title" id="wealth-title">Marrying Alike, Needing Less? Assortative Marriage and Wealth Adequacy</h4>
           <p class="paper-meta">With Yvette Zhang</p>
+          <p class="paper-desc">Using the China Family Panel Studies, we examine how each spouse’s earnings potential relates to the wealth couples accumulate and the wealth they need to maintain consumption after an income loss.</p>
         </article>
-        <article class="paper">
-          <h4 class="paper-title">Powering AI: Data Centers and Electricity Market Outcomes</h4>
+
+        <article class="paper" aria-labelledby="electricity-title">
+          <h4 class="paper-title" id="electricity-title">Powering AI: Data Centers and Electricity Market Outcomes</h4>
+          <p class="paper-desc">This project examines how residential electricity prices change when data centers open in a U.S. utility’s service area.</p>
         </article>
       </section>
 
-      <section aria-labelledby="report-heading">
+      <section id="research-report" aria-labelledby="report-heading">
         <h3 class="subhead" id="report-heading">Research Report</h3>
-        <article class="paper">
-          <h4 class="paper-title">Techno-Economic Analysis and Life Cycle Assessment of an Energy-Efficient Lignocellulosic Pulping Platform</h4>
-          <p class="paper-meta">In preparation</p>
+        <article class="paper" aria-labelledby="pulping-title">
+          <h4 class="paper-title" id="pulping-title">Techno-Economic Analysis and Life Cycle Assessment of an Energy-Efficient Lignocellulosic Pulping Platform</h4>
+          <p class="paper-meta">In preparation. USDA-NIFA project in collaboration with Michigan State University.</p>
         </article>
       </section>
     </main>
