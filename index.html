@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rong Zhang — Agricultural Economics</title>
-  <meta name="description" content="Rong Zhang is a Ph.D. Candidate in Agricultural Economics at Texas A&M University. Research in empirical industrial organization, food marketing, and consumer economics." />
+  <meta name="description" content="Rong Zhang is a Ph.D. candidate in Agricultural Economics at Texas A&amp;M University studying retail pricing, consumer demand, and digital marketing." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;family=Roboto+Slab:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
 
     /* al-folio-inspired styling: neutral background and typography */
@@ -111,11 +111,12 @@
       margin: 0 0 12px;
     }
     .intro { font-size: 16px; line-height: 1.8; margin: 12px 0; }
-    .hero .intro.muted {
-    text-align: justify;
-    text-justify: inter-word;
-    hyphens: auto;
-}
+    .hero .intro.muted, .paper-summary {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+    .hero > div:only-child { grid-column: 1 / -1; }
     .market { font-size: 15px; font-weight: 600; color: var(--brand); margin: 6px 0 18px; }
     .section-title {
       font-family: "Roboto Slab", Georgia, serif;
@@ -134,6 +135,7 @@
     }
     .paper-title { font-size: 18px; font-weight: 600; line-height: 1.5; margin: 0 0 7px; }
     .paper-meta { font-size: 14px; line-height: 1.65; color: var(--muted); margin: 4px 0; }
+    .paper-summary { font-size: 16px; line-height: 1.7; margin: 12px 0; }
     .paper-link { font-size: 14px; font-weight: 500; margin: 10px 0 0; }
     @media (max-width: 700px) {
       .hero { grid-template-columns: 1fr; gap: 25px; padding-bottom: 30px; }
@@ -162,12 +164,14 @@
 
     <main>
       <section class="hero" id="home">
-        <img class="profile" src="images/avatar.jpg" alt="Portrait of Rong Zhang" onerror="this.style.display='none'">
+        <img class="profile" src="images/avatar.jpg" alt="Portrait of Rong Zhang" width="960" height="1045" onerror="this.remove()">
         <div>
           <h2>Hi, I’m Rong Zhang.</h2>
           <p class="market">2026–2027 Academic Job Market Candidate</p>
-          <p class="intro muted">I am a Ph.D. Candidate in Agricultural Economics at Texas A&amp;M University. My primary research interests are in empirical industrial organization, food marketing, and consumer economics, with a focus on market structure, firm behavior, pricing, and consumer demand. My broader research interests include household economics, income inequality, and energy economics.</p>
-          <p class="intro">You can download my <a href="files/CV.pdf" target="_blank" rel="noopener noreferrer"><strong>CV here</strong></a>.</p>
+          <p class="intro muted">I am a Ph.D. candidate in Agricultural Economics at Texas A&amp;M University and expect to graduate in 2027.</p>
+          <p class="intro muted">I work in agricultural marketing and empirical industrial organization. I study how retailers decide which products to carry, how they set prices, and how consumers respond. My research on digital marketing examines how personalized recommendations shape which products shoppers notice online.</p>
+          <p class="intro muted">I also study how households adjust their spending when budgets tighten and how income and wealth shape their financial security.</p>
+          <p class="intro"><a href="files/CV.pdf" target="_blank" rel="noopener noreferrer"><strong>View my CV</strong> (PDF)</a></p>
         </div>
       </section>
 
@@ -176,7 +180,8 @@
         <div class="feature">
           <h3 class="paper-title">Retail Scale, Product Assortment, and Price Competition: Evidence from the U.S. Yogurt Market</h3>
           <p class="paper-meta">With Mengjie Li and Yvette Zhang</p>
-          <p class="paper-link"><a href="research.html#job-market-paper">Research details</a></p>
+          <p class="paper-summary">In the U.S. yogurt market, prices at large grocery chains are 7.7% higher on average than at small chains. Yet for the same product in the same week, large chains charge about 6% less. Our model shows how carrying a wider range of products can give retailers an incentive to lower prices even without a cost advantage.</p>
+          <p class="paper-link"><a href="research.html#job-market-paper">Read the abstract</a></p>
         </div>
       </section>
 
